@@ -1,0 +1,10 @@
+C:\Users\Refaela\source\repos\the_fifteen_game_02True\the_fifteen_game_02True\bin\Debug\the_fifteen_game_02True.exe.config
+C:\Users\Refaela\source\repos\the_fifteen_game_02True\the_fifteen_game_02True\bin\Debug\the_fifteen_game_02True.exe
+C:\Users\Refaela\source\repos\the_fifteen_game_02True\the_fifteen_game_02True\bin\Debug\the_fifteen_game_02True.pdb
+C:\Users\Refaela\source\repos\the_fifteen_game_02True\the_fifteen_game_02True\obj\Debug\the_fifteen_game_02True.csproj.AssemblyReference.cache
+C:\Users\Refaela\source\repos\the_fifteen_game_02True\the_fifteen_game_02True\obj\Debug\the_fifteen_game_02True.Form1.resources
+C:\Users\Refaela\source\repos\the_fifteen_game_02True\the_fifteen_game_02True\obj\Debug\the_fifteen_game_02True.Properties.Resources.resources
+C:\Users\Refaela\source\repos\the_fifteen_game_02True\the_fifteen_game_02True\obj\Debug\the_fifteen_game_02True.csproj.GenerateResource.cache
+C:\Users\Refaela\source\repos\the_fifteen_game_02True\the_fifteen_game_02True\obj\Debug\the_fifteen_game_02True.csproj.CoreCompileInputs.cache
+C:\Users\Refaela\source\repos\the_fifteen_game_02True\the_fifteen_game_02True\obj\Debug\the_fifteen_game_02True.exe
+C:\Users\Refaela\source\repos\the_fifteen_game_02True\the_fifteen_game_02True\obj\Debug\the_fifteen_game_02True.pdb
